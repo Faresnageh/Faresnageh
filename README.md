@@ -1,5 +1,12 @@
-### Hi, I'm Fares Nageh
+# Fares Nageh
 
-4th-year Computer Science student at Tanta University, currently learning .NET Backend Development.
+**4th-year Computer Science Student** | Tanta University  
+**Track:** .NET Backend Development
 
-**Currently learning:** C#, ASP.NET Core, SQL, Git & GitHub.
+### Technical Skills
+- **Languages & Backend:** C#, ASP.NET Core, OOP
+- **Databases:** SQL Server
+- **Tools & Version Control:** Git, GitHub
+
+### Connect
+- **LinkedIn:** [Fares Nageh](www.linkedin.com/in/fares-nageh-abdelaal-abdelaal-97775a33a)
