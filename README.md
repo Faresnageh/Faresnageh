@@ -9,4 +9,4 @@
 - **Tools & Version Control:** Git, GitHub
 
 ### Connect
-- **LinkedIn:** [Fares Nageh](https:www.linkedin.com/in/fares-nageh-abdelaal-abdelaal-97775a33a)
+- **LinkedIn:** [Fares Nageh](https://www.linkedin.com/in/fares-nageh-abdelaal-abdelaal-97775a33a)
